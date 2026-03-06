@@ -9,6 +9,48 @@
     <meta name="keywords"
         content="SME business management, small business software, inventory management, accounting software, CRM platform, business operations">
         <link rel="stylesheet" href="style.css">
+    <style>
+      /* Hamburger button */
+      .hamburger {
+        display: none;
+        flex-direction: column;
+        gap: 5px;
+        background: none;
+        border: none;
+        cursor: pointer;
+        padding: 4px;
+        margin-left: 12px;
+      }
+      .hamburger span {
+        display: block;
+        width: 24px;
+        height: 2px;
+        background: #ffffff;
+        border-radius: 2px;
+        transition: all 0.3s ease;
+      }
+      @media (max-width: 767px) {
+        .hamburger { display: flex; }
+        .nav-menu.open {
+          display: flex;
+          flex-direction: column;
+          position: absolute;
+          top: 100%;
+          left: 0;
+          right: 0;
+          background: #14213d;
+          border-radius: 0 0 16px 16px;
+          padding: 16px 24px;
+          gap: 16px;
+          z-index: 100;
+        }
+        .nav-menu.open .nav-link {
+          margin-left: 0;
+          font-size: 16px;
+        }
+        .header-nav { position: relative; }
+      }
+    </style>
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
@@ -30,12 +72,15 @@
                 <header class="header-nav">
                     <nav class="nav-container">
                         <div class="logo">SME App</div>
-                        <div class="nav-menu">
+                        <div class="nav-menu" id="navMenu">
                             <a href="#" class="nav-link">Home</a>
                             <a href="#" class="nav-link">About Us</a>
                             <a href="#" class="nav-link">Services</a>
                         </div>
                         <a href="#" class="sign-up-btn">Sign Up</a>
+                        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                          <span></span><span></span><span></span>
+                        </button>
                     </nav>
                 </header>
 
@@ -220,6 +265,13 @@
             </nav>
         </footer>
     </main>
+    <script>
+      const hamburger = document.getElementById('hamburger');
+      const navMenu = document.getElementById('navMenu');
+      hamburger.addEventListener('click', () => {
+        navMenu.classList.toggle('open');
+      });
+    </script>
 </body>
 
 </html>

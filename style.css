@@ -619,209 +619,496 @@ img {
   transition: box-shadow 0.3s ease;
 }
 
-/* Responsive media queries
-        @media (min-width: 640px) {
-            .hero-title {
-                font-size: 42px;
-                line-height: 50px;
-            }
 
-            .hero-description {
-                font-size: 22px;
-                line-height: 26px;
-            }
+/* ===== MOBILE FIRST: base styles for small screens ===== */
+@media (max-width: 767px) {
+  /* Nav */
+  .header-nav {
+    border-radius: 16px;
+    padding: 16px;
+    margin-bottom: 40px;
+  }
 
-            .section-button {
-                font-size: 20px;
-            }
+  .nav-container {
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
 
-            .feature-title {
-                font-size: 20px;
-                line-height: 20px;
-            }
+  .logo {
+    font-size: 20px;
+    margin-left: 8px;
+  }
 
-            .feature-description {
-                font-size: 28px;
-                line-height: 32px;
-            }
+  .nav-menu {
+    display: none; /* hide nav links on mobile */
+  }
 
-            .stat-number {
-                font-size: 56px;
-                line-height: 56px;
-            }
+  .sign-up-btn {
+    margin-left: auto;
+    padding: 8px 20px;
+    font-size: 13px;
+  }
 
-            .stat-label {
-                font-size: 28px;
-                line-height: 28px;
-            }
+  /* Hero */
+  .hero-section {
+    padding: 16px;
+  }
 
-            .stat-description {
-                font-size: 18px;
-                line-height: 18px;
-            }
+  .hero-content {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    margin-bottom: 48px;
+    gap: 24px;
+  }
 
-            .newsletter-form {
-                flex-direction: row;
-                align-items: center;
-            }
+  .hero-main {
+    padding: 28px 20px;
+    margin-bottom: 0;
+  }
 
-            .newsletter-input {
-                flex: 1;
-            }
-        }
+  .hero-title {
+    font-size: 32px;
+    line-height: 38px;
+    margin-bottom: 20px;
+  }
 
-        @media (min-width: 768px) {
-            .logo {
-                font-size: 32px;
-            }
+  .hero-description {
+    font-size: 16px;
+    line-height: 22px;
+    margin-bottom: 32px;
+  }
 
-            .nav-menu {
-                display: flex;
-            }
+  .learn-more-btn {
+    font-size: 14px;
+    padding: 12px 24px;
+  }
 
-            .nav-link {
-                font-size: 24px;
-                margin-left: 32px;
-            }
+  .hero-image {
+    width: 100%;
+    max-width: 100%;
+  }
 
-            .hero-content {
-                flex-direction: row;
-                align-items: center;
-            }
+  /* Features */
+  .features-section {
+    gap: 24px;
+    margin-bottom: 60px;
+    padding: 0 16px;
+  }
 
-            .hero-main {
-                width: 60%;
-                margin-right: -100px;
-                z-index: 1;
-            }
+  .section-button {
+    font-size: 14px;
+    padding: 14px 24px;
+  }
 
-            .hero-title {
-                font-size: 52px;
-                line-height: 62px;
-            }
+  .features-grid {
+    padding: 32px 20px;
+  }
 
-            .hero-description {
-                font-size: 26px;
-                line-height: 30px;
-            }
+  .grid-container {
+    grid-template-columns: 1fr;
+    row-gap: 40px;
+  }
 
-            .hero-image {
-                width: 48%;
-                max-width: none;
-            }
+  .feature-icon {
+    width: 64px;
+    height: 64px;
+    margin-bottom: 16px;
+  }
 
-            .grid-container {
-                grid-template-columns: repeat(2, 1fr);
-                gap: 48px;
-            }
+  .feature-title {
+    font-size: 14px;
+    line-height: 18px;
+    margin-bottom: 48px;
+  }
 
-            .stats-row {
-                flex-direction: row;
-                justify-content: space-between;
-            }
+  .feature-description {
+    font-size: 18px;
+    line-height: 24px;
+  }
 
-            .problem-cards {
-                grid-template-columns: repeat(2, 1fr);
-                gap: 48px;
-            }
+  /* Stats */
+  .stats-section {
+    padding: 48px 16px;
+  }
 
-            .platform-card-description {
-                width: 60%;
-            }
-        }
+  .stats-container {
+    gap: 48px;
+    margin-bottom: 40px;
+  }
 
-        @media (min-width: 1024px) {
-            .hero-section {
-                padding: 94px 32px;
-            }
+  .stats-button {
+    font-size: 14px;
+    padding: 14px 24px;
+  }
 
-            .hero-title {
-                font-size: 64px;
-                line-height: 76px;
-            }
+  .stats-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    width: 100%;
+  }
 
-            .hero-description {
-                font-size: 30px;
-                line-height: 36px;
-            }
+  .stat-number {
+    font-size: 36px;
+    line-height: 40px;
+  }
 
-            .learn-more-btn {
-                font-size: 20px;
-            }
+  .stat-label {
+    font-size: 16px;
+    line-height: 20px;
+  }
 
-            .section-button {
-                font-size: 24px;
-            }
+  .stat-description {
+    font-size: 12px;
+    line-height: 16px;
+  }
 
-            .feature-title {
-                font-size: 24px;
-                line-height: 24px;
-            }
+  /* Problem Section */
+  .problem-section {
+    margin: 60px 16px 0;
+    gap: 32px;
+    padding: 0;
+    width: calc(100% - 32px);
+  }
 
-            .feature-description {
-                font-size: 40px;
-                line-height: 48px;
-            }
+  .problem-button {
+    font-size: 14px;
+    padding: 12px 24px;
+  }
 
-            .stat-number {
-                font-size: 64px;
-                line-height: 64px;
-            }
+  .problem-title {
+    font-size: 28px;
+    line-height: 36px;
+  }
 
-            .stat-label {
-                font-size: 36px;
-                line-height: 36px;
-            }
+  .problem-grid {
+    padding: 24px 16px;
+  }
 
-            .stat-description {
-                font-size: 24px;
-                line-height: 24px;
-            }
+  .problem-cards {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
 
-            .problem-title {
-                font-size: 48px;
-                line-height: 56px;
-            }
+  .problem-card {
+    padding: 28px 20px;
+  }
 
-            .problem-card-title {
-                font-size: 32px;
-                line-height: 32px;
-            }
+  .problem-icon {
+    width: 60px;
+    height: 60px;
+  }
 
-            .problem-card-description {
-                font-size: 36px;
-                line-height: 36px;
-            }
+  .problem-card-title {
+    font-size: 13px;
+    margin-bottom: 40px;
+  }
 
-            .platform-title {
-                font-size: 48px;
-                line-height: 56px;
-            }
+  .problem-card-description {
+    font-size: 18px;
+    line-height: 22px;
+  }
 
-            .platform-card-title {
-                font-size: 28px;
-                line-height: 28px;
-            }
+  /* Platform Section */
+  .platform-section {
+    margin: 80px 0;
+  }
 
-            .platform-card-description {
-                font-size: 32px;
-                line-height: 38px;
-            }
-        }
+  .platform-title {
+    font-size: 28px;
+    line-height: 36px;
+    margin-bottom: 32px;
+  }
 
-        @media (min-width: 1280px) {
-            .hero-title {
-                font-size: 64px;
-                line-height: 76px;
-            }
+  .platform-cards {
+    gap: 20px;
+    padding: 0 16px;
+  }
 
-            .problem-title {
-                font-size: 64px;
-                line-height: 64px;
-            }
+  .platform-card {
+    padding: 28px 20px 200px;
+    height: auto;
+    min-height: 320px;
+    overflow: hidden;
+  }
 
-            .platform-title {
-                font-size: 64px;
-                line-height: 76px;
-            }
-        } */
+  .platform-card-title {
+    font-size: 13px;
+    margin-bottom: 16px;
+  }
+
+  .platform-card-description {
+    font-size: 16px;
+    line-height: 22px;
+    width: 100%;
+    margin-bottom: 24px;
+  }
+
+  .platform-card.right .platform-card-title,
+  .platform-card.right .platform-card-description {
+    text-align: left;
+    margin-left: 0;
+  }
+
+  .platform-image {
+    /* position: absolute;
+    bottom: 0;
+    right: 0;
+    top: auto; */
+    transform: none;
+    width: 100%;
+    max-width: 100%;
+    margin-top: -56px;
+    /* opacity: 0.5; */
+  }
+
+  .platform-image.left {
+    left: 0;
+    right: auto;
+  }
+
+  /* Footer */
+  .footer-section {
+    margin-top: 80px;
+    padding: 32px 16px;
+  }
+
+  .newsletter-container {
+    padding: 32px 16px;
+    margin-bottom: 40px;
+  }
+
+  .newsletter-form {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .newsletter-input {
+    flex: 1;
+    font-size: 14px;
+  }
+
+  .footer-nav {
+    gap: 40px;
+  }
+
+  .footer-links {
+    gap: 20px;
+  }
+}
+
+/* ===== TABLET ===== */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .header-nav {
+    padding: 20px 24px;
+    border-radius: 30px;
+    margin-bottom: 60px;
+  }
+
+  .logo {
+    font-size: 22px;
+  }
+
+  .nav-menu {
+    display: flex;
+  }
+
+  .nav-link {
+    font-size: 14px;
+    margin-left: 16px;
+  }
+
+  .hero-content {
+    grid-template-columns: 55% 45%;
+    margin-bottom: 80px;
+    width: 95%;
+  }
+
+  .hero-title {
+    font-size: 38px;
+    line-height: 46px;
+    margin-bottom: 24px;
+  }
+
+  .hero-description {
+    font-size: 18px;
+    line-height: 24px;
+    margin-bottom: 40px;
+  }
+
+  .features-section {
+    gap: 32px;
+    margin-bottom: 80px;
+    max-width: 95%;
+  }
+
+  .grid-container {
+    grid-template-columns: 1fr 1fr;
+    row-gap: 40px;
+  }
+
+  .feature-title {
+    font-size: 14px;
+    margin-bottom: 48px;
+  }
+
+  .feature-description {
+    font-size: 20px;
+    line-height: 26px;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    width: 95%;
+  }
+
+  .stats-container {
+    gap: 80px;
+  }
+
+  .stat-number {
+    font-size: 42px;
+    line-height: 42px;
+  }
+
+  .stat-label {
+    font-size: 20px;
+    line-height: 22px;
+  }
+
+  .problem-section {
+    margin: 80px 16px 0;
+    width: calc(100% - 32px);
+    max-width: 95%;
+    gap: 40px;
+  }
+
+  .problem-title {
+    font-size: 36px;
+    line-height: 44px;
+  }
+
+  .problem-cards {
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+
+  .platform-section {
+    margin: 100px 0;
+  }
+
+  .platform-title {
+    font-size: 38px;
+    line-height: 46px;
+  }
+
+  .platform-card {
+    padding: 100px 32px;
+    height: 320px;
+  }
+
+  .platform-card-description {
+    width: 60%;
+    font-size: 18px;
+    line-height: 24px;
+  }
+
+  .platform-image {
+    max-width: 55%;
+  }
+
+  .footer-section {
+    margin-top: 160px;
+  }
+
+  .newsletter-form {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .newsletter-input {
+    flex: 1;
+  }
+}
+
+/* ===== DESKTOP ===== */
+@media (min-width: 1024px) {
+  .nav-menu {
+    display: flex;
+  }
+
+  .hero-title {
+    font-size: 48px;
+    line-height: 56px;
+  }
+
+  .hero-description {
+    font-size: 24px;
+    line-height: 30px;
+  }
+
+  .section-button {
+    font-size: 18px;
+  }
+
+  .feature-title {
+    font-size: 18px;
+    line-height: 18px;
+  }
+
+  .feature-description {
+    font-size: 24px;
+    line-height: 28px;
+  }
+
+  .stat-number {
+    font-size: 48px;
+    line-height: 48px;
+  }
+
+  .stat-label {
+    font-size: 24px;
+    line-height: 24px;
+  }
+
+  .stat-description {
+    font-size: 16px;
+    line-height: 16px;
+  }
+
+  .newsletter-form {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .newsletter-input {
+    flex: 1;
+  }
+}
+
+/* ===== LARGE DESKTOP ===== */
+@media (min-width: 1280px) {
+  .hero-title {
+    font-size: 56px;
+    line-height: 1;
+  }
+
+  .hero-description {
+    font-size: 30px;
+    line-height: 32px;
+  }
+
+  .problem-title {
+    font-size: 56px;
+    line-height: 1;
+  }
+
+  .platform-title {
+    font-size: 56px;
+    line-height: 1;
+  }
+}
+
+
